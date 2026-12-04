@@ -4,7 +4,7 @@
   "shortName": "CAHL",
   "defaultRink": "Kim St-Pierre Arena",
   "source": "google-sheet",
-  "updated": "2026-11-27T00:22:21Z",
+  "updated": "2026-12-04T23:01:36Z",
   "schedule": [
     {
       "week": "1",
@@ -1610,6 +1610,107 @@
           "player": "Shane Ford",
           "g": 1,
           "a": 1
+        }
+      ]
+    },
+    {
+      "date": "Wed, Dec 2, 2026",
+      "iso": "2026-12-02",
+      "stats": [
+        {
+          "player": "Adam Porter",
+          "g": 4,
+          "a": 0
+        },
+        {
+          "player": "Andy Skobin",
+          "g": 0,
+          "a": 1
+        },
+        {
+          "player": "Ben Levesque",
+          "g": 2,
+          "a": 1
+        },
+        {
+          "player": "Carter Howell",
+          "g": 1,
+          "a": 0
+        },
+        {
+          "player": "Eric McDougal (G)",
+          "g": 0,
+          "a": 0
+        },
+        {
+          "player": "Jesse Quincey",
+          "g": 1,
+          "a": 0
+        },
+        {
+          "player": "Jordan Dewey",
+          "g": 2,
+          "a": 0
+        },
+        {
+          "player": "Lavalliere Coby",
+          "g": 2,
+          "a": 2
+        },
+        {
+          "player": "Leigh Sawyer",
+          "g": 2,
+          "a": 1
+        },
+        {
+          "player": "Lorne Lucas",
+          "g": 1,
+          "a": 2
+        },
+        {
+          "player": "Marc Levesque",
+          "g": 0,
+          "a": 1
+        },
+        {
+          "player": "Mark Lucas",
+          "g": 0,
+          "a": 1
+        },
+        {
+          "player": "Mark Massel",
+          "g": 0,
+          "a": 0
+        },
+        {
+          "player": "Mike Stacey",
+          "g": 0,
+          "a": 2
+        },
+        {
+          "player": "Nick Montour",
+          "g": 0,
+          "a": 4
+        },
+        {
+          "player": "Shane Ford",
+          "g": 1,
+          "a": 1
+        },
+        {
+          "player": "Stephane Goyette",
+          "g": 1,
+          "a": 3
+        },
+        {
+          "player": "Steve Diabo",
+          "g": 1,
+          "a": 1
+        },
+        {
+          "player": "Travis McCumber",
+          "g": 0,
+          "a": 0
         }
       ]
     }
