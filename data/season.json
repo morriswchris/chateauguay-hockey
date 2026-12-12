@@ -4,7 +4,7 @@
   "shortName": "CAHL",
   "defaultRink": "Kim St-Pierre Arena",
   "source": "google-sheet",
-  "updated": "2026-12-11T07:57:30Z",
+  "updated": "2026-12-12T08:04:17Z",
   "schedule": [
     {
       "week": "1",
@@ -1817,6 +1817,14 @@
     }
   ],
   "news": [
+    {
+      "date": "Wed, Dec 9, 2026",
+      "iso": "2026-12-09",
+      "tag": "",
+      "title": "Dec 9th  (Week14)",
+      "body": "Game 1 – White 2, Black 5\r\nGame 2 – White 1, Black 5\r\nGame 3 – White 3, Black 3\n\r\n🏒 THIS WEEK ON THE ICE – GOALS, GLORY & QUESTIONABLE DECISIONS!\r\nWell folks, another week in the books, and what a week it was! There were goals, assists, flying legs, questionable defensive decisions, and a few guys who may still be wondering what happened out there!\n\r\n🔥 TEAM BLACK – THE POINT-PRODUCING MACHINES\r\nFirst up, Rheault returned from his Utah getaway looking like he'd spent the entire trip drinking rocket fuel and watching hockey highlights! Fully energized, he came back ready to make some noise, setting up 4 absolute beauties. The opposition was probably wishing he'd stayed on vacation! Rheault was rewarded with 1st Star of the Game. Well deserved!\r\nThe Lucas brothers, Mark and Lorne, were also thrilled to have Mathieu back in the lineup. Apparently, the missing piece of the puzzle had finally returned! His presence made a huge difference to the overall gameplay, and Lorne wasted no time celebrating, potting himself a pair of goals. Coincidence? We think not!\n\r\nThen there's Mr. BriseBois. Somebody might want to investigate this guy's relationship with the Levesque brothers because every time he's on their line, the points just keep rolling in! This week he put up an impressive 3 goals and 2 assists, proving that sometimes it's not about how fast you skate, but who you hang around with! He takes home 2nd Star. Keep feeding those boys!\r\nAnd let's not forget Steven Diabo, who decided that playing defence was getting a little too boring. He jumped up front to join Benny and Pat, and apparently discovered his true calling! With 2 goals and 2 assists, the experiment was a huge success. Management may have to reconsider his defensive responsibilities! Steven grabs 3rd Star.\n\r\n⚪ TEAM WHITE – NOT GOING DOWN WITHOUT A FIGHT!\r\nYoungblood Howell had himself quite the night, putting up 2 goals and 2 assists. The young fella was flying out there! At this rate, the veterans might have to start checking their retirement plans. Great game, Howell!\r\n\n🥅 THE INJURY REPORT – RUB & TUG EDITION\r\nUnfortunately, not everyone escaped the night unscathed.\r\nGoalie Eric took a nasty slapshot right to the collarbone late in the game. That's one way to remind everyone that goalies are human too!\r\nBut apparently, the injury wasn't serious enough to keep him away from the massage parlour, the very next day. Word has it he was getting some treatment, although we're not entirely sure the right bones were being worked on! 😂\r\nThankfully, Eric is expected to make a full recovery. We're just hoping he remembers to wear his goalie equipment next time!\r\n\n🏆 THE FINAL WHISTLE\r\nTeam Black may have had a slight edge this week, but Team White certainly kept things interesting. As always, there were plenty of great plays, good laughs, and enough questionable hockey decisions to keep the coaching staff busy for another week.\r\nThat's another week in the books, folks!\r\nKeep your heads up, your sticks on the ice, and your massage appointments strictly professional!\r\nSee you next week at the rink! 🏒🍻",
+      "pinned": false
+    },
     {
       "date": "Wed, Nov 25, 2026",
       "iso": "2026-11-25",
