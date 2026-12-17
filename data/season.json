@@ -4,7 +4,7 @@
   "shortName": "CAHL",
   "defaultRink": "Kim St-Pierre Arena",
   "source": "google-sheet",
-  "updated": "2026-12-12T08:04:17Z",
+  "updated": "2026-12-17T20:22:19Z",
   "schedule": [
     {
       "week": "1",
@@ -1789,6 +1789,11 @@
           "a": 2
         },
         {
+          "player": "Patrick Robertson (G)",
+          "g": 0,
+          "a": 0
+        },
+        {
           "player": "Shane Ford",
           "g": 2,
           "a": 2
@@ -1814,9 +1819,133 @@
           "a": 1
         }
       ]
+    },
+    {
+      "date": "Wed, Dec 16, 2026",
+      "iso": "2026-12-16",
+      "stats": [
+        {
+          "player": "Adam Porter",
+          "g": 0,
+          "a": 0
+        },
+        {
+          "player": "Andy Skobin",
+          "g": 0,
+          "a": 0
+        },
+        {
+          "player": "Arune Paul",
+          "g": 1,
+          "a": 1
+        },
+        {
+          "player": "Ben Levesque",
+          "g": 2,
+          "a": 3
+        },
+        {
+          "player": "Carter Howell",
+          "g": 2,
+          "a": 1
+        },
+        {
+          "player": "Eric McDougal (G)",
+          "g": 0,
+          "a": 0
+        },
+        {
+          "player": "Francis Chenevert",
+          "g": 2,
+          "a": 2
+        },
+        {
+          "player": "Jarret Butler",
+          "g": 2,
+          "a": 1
+        },
+        {
+          "player": "Kevin Donnely",
+          "g": 3,
+          "a": 1
+        },
+        {
+          "player": "Lavalliere Coby",
+          "g": 2,
+          "a": 1
+        },
+        {
+          "player": "Lorne Lucas",
+          "g": 0,
+          "a": 2
+        },
+        {
+          "player": "Marc Levesque",
+          "g": 1,
+          "a": 4
+        },
+        {
+          "player": "Mark Lucas",
+          "g": 0,
+          "a": 3
+        },
+        {
+          "player": "Mike Stacey",
+          "g": 0,
+          "a": 1
+        },
+        {
+          "player": "Owen Lavalliere",
+          "g": 1,
+          "a": 2
+        },
+        {
+          "player": "Pat Brisebois",
+          "g": 0,
+          "a": 1
+        },
+        {
+          "player": "Patrick Robertson (G)",
+          "g": 0,
+          "a": 0
+        },
+        {
+          "player": "Shane Ford",
+          "g": 3,
+          "a": 2
+        },
+        {
+          "player": "Stephane Goyette",
+          "g": 1,
+          "a": 6
+        },
+        {
+          "player": "Steve Diabo",
+          "g": 0,
+          "a": 3
+        },
+        {
+          "player": "Tim Wilson",
+          "g": 0,
+          "a": 1
+        },
+        {
+          "player": "Travis McCumber",
+          "g": 0,
+          "a": 1
+        }
+      ]
     }
   ],
   "news": [
+    {
+      "date": "Wed, Dec 16, 2026",
+      "iso": "2026-12-16",
+      "tag": "",
+      "title": "Dec 16th  (Week15)",
+      "body": "Below are the game details,\nGame 1 – White 5, Black 3\nGame 2 – White 3, Black 5\nGame 3 – White 3, Black 1\n\n🏒 PUCKS, POINTS & HOLIDAY CHEER! ANOTHER NIGHT OF HOCKEY CHAOS!\nWell, well, well… another Wednesday night, another round of questionable defensive decisions, goalies earning every penny (even if they're not getting paid), and enough points flying around to make the NHL scouting department nervous!\nLast night's skate was another one for the books! Both Black and White came ready to play, and neither team was interested in giving the other an early Christmas present. There were goals, assists, big saves, and probably a few players wondering why they didn't stretch a little longer before hitting the ice!\nLet's get to the action!\n\n⭐ FIRST STAR – STEPHANE GOYETTE (TEAM WHITE)\nSomeone check Stephane's jersey because we're pretty sure there was a magnet sewn into it! The man was touching the puck ALL NIGHT LONG!\nStephane put on an absolute clinic with 5 assists and 1 goal, earning himself First Star honours. At some point, the Black team may have wanted to ask him politely to share the puck with everyone else!\nSeriously, was he playing hockey or running a puck distribution company? 😂\n\nFRANCIS – TEAM WHITE\nFrancis came into the night with one thing on his mind: HAT TRICK!\nHe got two goals and two assists, putting together a fantastic performance, but unfortunately fell one goal short of the magical three.\nSo close, Francis! We know you're probably already planning your revenge for January 6th. Maybe next time the puck will cooperate!\n\nJARET BUTLER – TEAM WHITE\nTeam White's sniper decided that regular goals were just too boring. Jaret stepped up and buried a penalty shot goal!\nCool, calm, collected… and absolutely no pressure whatsoever with everyone watching. 😂\nThat's how you make a statement!\n\n⭐ SECOND STAR – MARKY LEVESQUE (TEAM BLACK)\nAnd here we go again… THE LEVESQUE BROTHERS!\nAnother week, another 10-point combined performance. At this point, the rest of the league might want to start a support group.\nThe fans were practically screaming every time these two touched the puck. If you're lucky enough to be the third man on that line, congratulations! Just show up, keep your stick on the ice, and get ready to collect some points!\nMarky finished the night with 1 goal and 4 assists. Apparently, sharing is caring, and Marky was feeling VERY generous!\n\n⭐ THIRD STAR – KEVIN DONNELLY (TEAM BLACK)\nFresh off a cruise and clearly well-rested, Kevin returned to the ice with absolutely no intention of taking it easy!\nMaybe the cruise had an all-inclusive scoring package because Kevin came back with 3 goals and 1 assist!\nThat's right, folks. While the rest of us are still recovering from holiday buffets, Kevin is already handing out goals like souvenirs.\nWelcome back, Kevin! We hope you enjoyed the cruise because the other team certainly didn't enjoy your return! 😂\n\n🥅 THE GOALIE REPORT\nA huge shoutout to Eric and Pat for doing an amazing job holding down the fort between the pipes.\nThey faced plenty of action, kept their teams in it, and probably deserve a nice long vacation after dealing with all those shooters.\nTwo weeks off? They might need three!\n\n🏆 THE FINAL SCORE\nThe White team managed to take 2 out of the 3 games, but don't let that fool you. The scores were close, the competition was fierce, and both teams brought plenty of energy.\nAnother fantastic night of hockey, lots of laughs, great plays, and enough scoring to keep the group chat busy until next week!\n\n🎄 AND NOW… THE GREAT HOLIDAY HOCKEY HIBERNATION!\nThe teams are officially heading into a two-week break to recharge, spend time with family, enjoy the holidays, and possibly work on their cardio (or at least pretend they're going to).\nEnjoy the break, everyone! Eat the cookies, enjoy the turkey, and maybe don't forget where you put your hockey gear!\nJust remember: January 6th is coming, and those New Year's resolutions won't score goals for you!\n\n🏒 SEE EVERYONE BACK ON JANUARY 6TH!\nHappy Holidays, everyone! Stay safe, stay merry, and keep those sticks on the ice! 🍻🎅",
+      "pinned": false
+    },
     {
       "date": "Wed, Dec 9, 2026",
       "iso": "2026-12-09",
